@@ -1,5 +1,5 @@
 {
-  "next_lesson": 34,
+  "next_lesson": 37,
   "log": [
     {
       "lesson": 1,
@@ -258,27 +258,43 @@
     },
     {
       "lesson": 31,
-      "status": "scheduled via Metricool",
+      "status": "PUBLISHED on TikTok",
       "video": "videos/ds31_p1_credit_framing.mp4",
       "publish": "2026-11-28T08:00 Africa/Lagos",
-      "metricool_id": 445148802
+      "metricool_id": 445148802,
+      "tiktok_url": "https://www.tiktok.com/@_drhola/video/7713114359639133460"
     },
     {
       "lesson": 32,
-      "status": "scheduled via Metricool",
+      "status": "ERROR: You have reached your Metricool account limit. (not posted; reschedule in December)",
       "video": "videos/ds32_p1_credit_eda.mp4",
       "publish": "2026-11-28T13:00 Africa/Lagos",
       "metricool_id": 445148809
     },
     {
       "lesson": 33,
-      "status": "scheduled via Metricool",
+      "status": "ERROR: You have reached your Metricool account limit. (not posted; reschedule in December)",
       "video": "videos/ds33_p1_credit_model.mp4",
       "publish": "2026-11-28T20:00 Africa/Lagos",
       "metricool_id": 445148821
+    },
+    {
+      "lesson": 34,
+      "status": "rendered and pushed 2026-11-29; NOT scheduled (Metricool November account limit reached)",
+      "video": "videos/ds34_p2_clinic_framing.mp4"
+    },
+    {
+      "lesson": 35,
+      "status": "rendered and pushed 2026-11-29; NOT scheduled (Metricool November account limit reached)",
+      "video": "videos/ds35_p2_clinic_eda.mp4"
+    },
+    {
+      "lesson": 36,
+      "status": "rendered and pushed 2026-11-29; NOT scheduled (Metricool November account limit reached)",
+      "video": "videos/ds36_p2_clinic_model.mp4"
     }
   ],
   "academy_next": 40,
-  "posted_through": 30,
-  "posting_note": "Metricool Free plan (20 posts/month). November already had 20 posts before the Nov 28 run; that run scheduled lessons 31-33 (08:00, 13:00, 20:00 Lagos) as instructed, so November now has 23. They may fail with the account limit, as lessons 16, 17 and 20 did in October. Next run: check 31-33 with getScheduledPosts; set posted_through only for PUBLISHED, and record any ERROR."
+  "posted_through": 31,
+  "posting_note": "Metricool Free plan (20 posts/month). November limit reached: lessons 32 and 33 (scheduled 2026-11-28) failed with 'You have reached your Metricool account limit.' Lesson 31 published. Nov 29 run rendered lessons 34-36 but did not schedule them. Backlog to post from December: 32, 33, 34, 35, 36 (videos already in videos/)."
 }
