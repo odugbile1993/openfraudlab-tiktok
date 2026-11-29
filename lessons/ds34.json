@@ -1,0 +1,71 @@
+{
+ "series": "Data Science from Scratch",
+ "lesson": 34,
+ "slides": [
+  {
+   "tag": "LESSON 34",
+   "text": "Project 2: Clinic no-shows",
+   "sub": "Framing the problem",
+   "size": 88,
+   "say": "Data Science from Scratch, lesson thirty-four: project two, clinic no-shows. Framing the problem, and preparing the data."
+  },
+  {
+   "tag": "THE QUESTION",
+   "text": "Will this patient attend?",
+   "sub": "Predict risk at booking",
+   "size": 80,
+   "say": "Here's the question. When an appointment is booked, how likely is the patient to miss it? A clinic could use that answer to send extra reminders, or plan its schedule better."
+  },
+  {
+   "tag": "THE DATA",
+   "text": "5,000 appointments",
+   "sub": "Synthetic practice data, 2025",
+   "size": 80,
+   "say": "Our practice dataset has five thousand synthetic outpatient appointments. Each row is one appointment, with the patient's age, department, booking date, appointment date, distance from the clinic, and their past attendance."
+  },
+  {
+   "tag": "THE TARGET",
+   "text": "no_show = 1 or 0",
+   "sub": "About 30% missed",
+   "size": 80,
+   "say": "The target column is no show: one if the patient missed the appointment, zero if they came. About thirty percent were missed. That's less rare than fraud, but accuracy alone still won't tell the full story."
+  },
+  {
+   "tag": "A PANDAS TRAP",
+   "text": "\"None\" isn't missing",
+   "sub": "Insurance: None means no cover",
+   "size": 80,
+   "say": "Watch out for a pandas trap. In the insurance column, the word None means the patient has no insurance. But by default, pandas reads that text as a missing value. Load the file with keep default N A set to false, so only truly empty cells count as missing."
+  },
+  {
+   "tag": "MISSING VALUES",
+   "text": "Check, then fill",
+   "sub": "Distance and insurance",
+   "size": 80,
+   "say": "Then check what's really missing. About a hundred distances and seventy insurance values are blank. Fill distance with the median, give insurance an unknown category, and write down what you did."
+  },
+  {
+   "tag": "NEW FEATURE",
+   "text": "Lead time",
+   "sub": "Appointment date − booking date",
+   "size": 80,
+   "say": "Now build a useful feature: lead time. That's the number of days between booking and the appointment itself. In this data, the median lead time is ten days."
+  },
+  {
+   "tag": "NEXT LESSON",
+   "text": "Who misses appointments?",
+   "sub": "Project 2 · Part 2",
+   "size": 80,
+   "say": "Next lesson: part two of the project. Exploring the data, to see who misses appointments."
+  },
+  {
+   "tag": "THANKS FOR WATCHING",
+   "text": "Follow, like & share for more",
+   "size": 92,
+   "sub": "Ayodele Odugbile · OpenFraudLab",
+   "say": "Follow, like, and share for more. This lesson was brought to you by Ayodele Odugbile, of OpenFraudLab."
+  }
+ ],
+ "summary": "Project 2 predicts appointment no-shows at booking time, using a synthetic dataset of 5,000 clinic appointments. We define the target (about 30% missed), avoid the pandas trap that reads the text \"None\" as missing, fill the real gaps, and build a lead-time feature.",
+ "practice": "Imagine you run a clinic's front desk. Write down 5 things you know on the day an appointment is booked, and 2 things you only learn later. Explain why the later ones must not be used to predict a no-show."
+}

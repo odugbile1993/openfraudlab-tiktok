@@ -1,0 +1,71 @@
+{
+ "series": "Data Science from Scratch",
+ "lesson": 36,
+ "slides": [
+  {
+   "tag": "LESSON 36",
+   "text": "Predicting no-shows",
+   "sub": "Project 2 · Part 3",
+   "size": 88,
+   "say": "Data Science from Scratch, lesson thirty-six: project two, part three. Predicting no-shows, and targeting reminders."
+  },
+  {
+   "tag": "SPLIT BY TIME",
+   "text": "Train Jan–Sep, test Oct+",
+   "sub": "Past → future",
+   "size": 80,
+   "say": "First, split by time. Train on appointments from January to September 2025, and test on October onwards. That's about three thousand eight hundred appointments to learn from, and about eleven hundred to test on."
+  },
+  {
+   "tag": "THE MODEL",
+   "text": "Logistic regression",
+   "sub": "A no-show probability",
+   "size": 80,
+   "say": "We use logistic regression again. It combines lead time, past no-shows, distance, reminders and the other columns into a probability that each patient misses their appointment."
+  },
+  {
+   "tag": "HOW GOOD?",
+   "text": "AUC ≈ 0.75",
+   "sub": "Past no-shows alone: 0.66",
+   "size": 80,
+   "say": "On the test months, the model scored an AUC of about zero point seven five. A simple rule using only past no-shows scored about zero point six six. So combining features helps."
+  },
+  {
+   "tag": "TARGET REMINDERS",
+   "text": "Call the riskiest 30%",
+   "sub": "Over half of all no-shows",
+   "size": 80,
+   "say": "Now turn scores into action. The riskiest thirty percent of test appointments held about fifty-five percent of all the no-shows. So a reminder call to that group reaches far more likely no-shows than calling at random."
+  },
+  {
+   "tag": "THE TRADE-OFF",
+   "text": "Calls cost staff time",
+   "sub": "Set the cut-off by capacity",
+   "size": 80,
+   "say": "Calls take staff time, so the cut-off depends on how many calls the clinic can make. And the model tells you who is likely to miss, not whether a call will help. To find out, test it: call some high-risk patients, not others, and compare."
+  },
+  {
+   "tag": "BE CAREFUL",
+   "text": "Support, don't punish",
+   "sub": "Never refuse care by score",
+   "size": 80,
+   "say": "One more rule. Use predictions to help patients attend, never to refuse or delay their care. And check the model's errors across groups, like we did in lesson twenty-nine."
+  },
+  {
+   "tag": "NEXT LESSON",
+   "text": "Project 3: City rents",
+   "sub": "Cleaning listings, building features",
+   "size": 80,
+   "say": "Next lesson, we start project three: city rents. Cleaning the listings, and building features."
+  },
+  {
+   "tag": "THANKS FOR WATCHING",
+   "text": "Follow, like & share for more",
+   "size": 92,
+   "sub": "Ayodele Odugbile · OpenFraudLab",
+   "say": "Follow, like, and share for more. This lesson was brought to you by Ayodele Odugbile, of OpenFraudLab."
+  }
+ ],
+ "summary": "Split by time, fit a logistic regression to get no-show probabilities, and check it with AUC (about 0.75 on the test months, versus 0.66 for past no-shows alone). Then target reminders at the riskiest patients, set the cut-off by staff capacity, test whether calls help, and use scores to support patients, never to refuse care.",
+ "practice": "Out of 100 appointments, a model's riskiest 30 include 17 people who would miss, and the other 70 include 13 who would miss. If staff call the riskiest 30, what share of all no-shows do they reach? What share would 30 random calls reach on average?"
+}

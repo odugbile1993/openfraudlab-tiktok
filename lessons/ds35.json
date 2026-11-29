@@ -1,0 +1,71 @@
+{
+ "series": "Data Science from Scratch",
+ "lesson": 35,
+ "slides": [
+  {
+   "tag": "LESSON 35",
+   "text": "Who misses appointments?",
+   "sub": "Project 2 · Part 2",
+   "size": 88,
+   "say": "Data Science from Scratch, lesson thirty-five: project two, part two. Who misses appointments, and why?"
+  },
+  {
+   "tag": "THE METHOD",
+   "text": "Group, then compare",
+   "sub": "No-show rate per group",
+   "size": 80,
+   "say": "The method is the same as project one. Group the appointments by one column, then compare the no-show rate in each group. And always check how many rows are in each group."
+  },
+  {
+   "tag": "LEAD TIME",
+   "text": "Longer wait, more no-shows",
+   "sub": "1–7 days: 25% · 30+: 56%",
+   "size": 80,
+   "say": "Lead time is a strong signal. Appointments booked one to seven days ahead were missed about twenty-five percent of the time. Booked more than thirty days ahead, that rose to about fifty-six percent."
+  },
+  {
+   "tag": "HISTORY",
+   "text": "Past no-shows repeat",
+   "sub": "None before: 21%",
+   "size": 80,
+   "say": "History matters too. Patients with no previous no-shows missed about twenty-one percent of appointments. Patients with three or more missed about sixty-two percent, but that's only ninety-two patients, so treat it with care."
+  },
+  {
+   "tag": "DISTANCE",
+   "text": "Farther away, more misses",
+   "sub": "Under 5 km: 25% · 20+: 40%",
+   "size": 80,
+   "say": "Distance also plays a part. Patients living within five kilometres missed about twenty-five percent. Those more than twenty kilometres away missed about forty percent."
+  },
+  {
+   "tag": "SMS REMINDERS",
+   "text": "Reminded: 25% vs 40%",
+   "sub": "Gap holds within lead times",
+   "size": 80,
+   "say": "Patients who got an SMS reminder missed about twenty-five percent, compared with forty percent for those who didn't. The gap holds within each lead time group. Still, this is a pattern, not proof that the reminder caused it."
+  },
+  {
+   "tag": "SMALL EFFECTS",
+   "text": "Rain barely matters",
+   "sub": "32% vs 30%",
+   "size": 80,
+   "say": "Not everything matters much. On days with rain forecast, the no-show rate was about thirty-two percent, versus thirty on other days. And men and women differed by less than two points."
+  },
+  {
+   "tag": "NEXT LESSON",
+   "text": "Predicting no-shows",
+   "sub": "Project 2 · Part 3",
+   "size": 80,
+   "say": "Next lesson: part three. Predicting no-shows, and deciding who to remind."
+  },
+  {
+   "tag": "THANKS FOR WATCHING",
+   "text": "Follow, like & share for more",
+   "size": 92,
+   "sub": "Ayodele Odugbile · OpenFraudLab",
+   "say": "Follow, like, and share for more. This lesson was brought to you by Ayodele Odugbile, of OpenFraudLab."
+  }
+ ],
+ "summary": "Grouping appointments and comparing no-show rates shows that longer lead times, previous no-shows and longer distances go with more missed appointments, and reminded patients missed fewer. Rain and patient sex made little difference. Always check group sizes, and remember a pattern is not proof of cause.",
+ "practice": "Make a small table of 10 imaginary appointments with two columns: lead time in days and attended (yes or no). Split them into short waits (7 days or less) and long waits, then work out the no-show rate for each group."
+}
