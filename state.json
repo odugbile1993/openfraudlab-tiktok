@@ -1,5 +1,5 @@
 {
-  "next_lesson": 37,
+  "next_lesson": 40,
   "log": [
     {
       "lesson": 1,
@@ -292,9 +292,24 @@
       "lesson": 36,
       "status": "rendered and pushed 2026-11-29; NOT scheduled (Metricool November account limit reached)",
       "video": "videos/ds36_p2_clinic_model.mp4"
+    },
+    {
+      "lesson": 37,
+      "status": "rendered and pushed 2026-11-30; NOT scheduled (Metricool November account limit reached)",
+      "video": "videos/ds37_p3_rent_framing.mp4"
+    },
+    {
+      "lesson": 38,
+      "status": "rendered and pushed 2026-11-30; NOT scheduled (Metricool November account limit reached)",
+      "video": "videos/ds38_p3_rent_eda.mp4"
+    },
+    {
+      "lesson": 39,
+      "status": "rendered and pushed 2026-11-30; NOT scheduled (Metricool November account limit reached)",
+      "video": "videos/ds39_p3_rent_model.mp4"
     }
   ],
   "academy_next": 40,
   "posted_through": 31,
-  "posting_note": "Metricool Free plan (20 posts/month). November limit reached: lessons 32 and 33 (scheduled 2026-11-28) failed with 'You have reached your Metricool account limit.' Lesson 31 published. Nov 29 run rendered lessons 34-36 but did not schedule them. Backlog to post from December: 32, 33, 34, 35, 36 (videos already in videos/)."
+  "posting_note": "Metricool Free plan (20 posts/month). November limit reached: lessons 32 and 33 (scheduled 2026-11-28) failed with 'You have reached your Metricool account limit.' Lesson 31 published. Nov 29 and Nov 30 runs rendered lessons 34-39 but did not schedule them. Backlog to post from December: 32-39 (videos already in videos/). curriculum.json ends at lesson 39."
 }
