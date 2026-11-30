@@ -50,4 +50,4 @@ Follow, like, and share for more. This lesson was brought to you by Ayodele Odug
 
 ---
 
-[← Lesson 35](lesson-35.md)
+[← Lesson 35](lesson-35.md) · [Lesson 37 →](lesson-37.md)

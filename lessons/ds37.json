@@ -1,0 +1,71 @@
+{
+ "series": "Data Science from Scratch",
+ "lesson": 37,
+ "slides": [
+  {
+   "tag": "LESSON 37",
+   "text": "Project 3: City rents",
+   "sub": "Cleaning listings, building features",
+   "size": 88,
+   "say": "Data Science from Scratch, lesson thirty-seven: project three, city rents. Cleaning the listings, and building features."
+  },
+  {
+   "tag": "THE QUESTION",
+   "text": "What should this rent?",
+   "sub": "Estimate a fair monthly rent",
+   "size": 80,
+   "say": "Here's the question. Given a property's size, type, location and features, what monthly rent would we expect? That can help price a listing, or spot one that looks overpriced."
+  },
+  {
+   "tag": "THE DATA",
+   "text": "2,512 listings",
+   "sub": "Synthetic practice data, 2025",
+   "size": 80,
+   "say": "Our practice dataset has two thousand five hundred and twelve synthetic rental listings from one fictional city in 2025. They're not real market prices. Each row has the neighbourhood, property type, rooms, size, features and asking rent."
+  },
+  {
+   "tag": "THE TARGET",
+   "text": "monthly_rent_usd",
+   "sub": "A number, not a yes or no",
+   "size": 80,
+   "say": "The target is monthly rent in US dollars. We're predicting a number, so this is a regression problem, like lesson nineteen."
+  },
+  {
+   "tag": "DUPLICATES",
+   "text": "drop_duplicates()",
+   "sub": "12 repeated listings removed",
+   "size": 80,
+   "say": "First, duplicates. Twelve listings appear twice with identical details. Drop the copies, leaving two thousand five hundred."
+  },
+  {
+   "tag": "MISSING VALUES",
+   "text": "Fill, then flag",
+   "sub": "Size and year built",
+   "size": 80,
+   "say": "About a hundred and thirty sizes and sixty-six build years are blank. Fill size with the median for that property type, fill build year with the median, and add a flag column marking what was filled."
+  },
+  {
+   "tag": "NEW FEATURES",
+   "text": "Age and rent per m²",
+   "sub": "Age = 2025 − year built",
+   "size": 80,
+   "say": "Now build features. Building age is twenty twenty-five minus the year built. Rent per square metre is great for exploring, but it's calculated from the rent, so keep it out of the model. That would be leakage."
+  },
+  {
+   "tag": "NEXT LESSON",
+   "text": "Exploring rents",
+   "sub": "Project 3 · Part 2",
+   "size": 80,
+   "say": "Next lesson: part two of the project. Exploring how rents change across the city."
+  },
+  {
+   "tag": "THANKS FOR WATCHING",
+   "text": "Follow, like & share for more",
+   "size": 92,
+   "sub": "Ayodele Odugbile · OpenFraudLab",
+   "say": "Follow, like, and share for more. This lesson was brought to you by Ayodele Odugbile, of OpenFraudLab."
+  }
+ ],
+ "summary": "Frame rent estimation as a regression problem, remove 12 duplicated listings, fill missing size and build year (and flag them), and build features such as building age. Rent per square metre is useful for exploring, but it uses the target, so keep it out of the model.",
+ "practice": "A 60 square metre flat rents for $1,500 a month and a 90 square metre flat rents for $1,800. Work out the rent per square metre for each. Which one is cheaper for its size?"
+}

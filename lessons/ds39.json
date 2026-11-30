@@ -1,0 +1,71 @@
+{
+ "series": "Data Science from Scratch",
+ "lesson": 39,
+ "slides": [
+  {
+   "tag": "LESSON 39",
+   "text": "A rent price model",
+   "sub": "Project 3 · Part 3",
+   "size": 88,
+   "say": "Data Science from Scratch, lesson thirty-nine: project three, part three. A rent price model, error analysis, and a portfolio write-up."
+  },
+  {
+   "tag": "SPLIT BY TIME",
+   "text": "Train Jan–Jul, test Aug+",
+   "sub": "Past → future",
+   "size": 80,
+   "say": "Split by time again. Train on January to July, about two thousand listings, and test on August and September, about five hundred. Fill missing values using the training data only."
+  },
+  {
+   "tag": "THE BASELINE",
+   "text": "MAE ≈ $605",
+   "sub": "Median rent by property type",
+   "size": 80,
+   "say": "First, a simple baseline: predict the median rent for each property type. Its mean absolute error, the average miss, is about six hundred and five dollars."
+  },
+  {
+   "tag": "THE MODEL",
+   "text": "Regression on log(rent)",
+   "sub": "Handles the skew",
+   "size": 80,
+   "say": "Now a linear regression on all the features. Rent is skewed, so we predict the log of the rent, then convert back. The average miss drops to about two hundred and sixty-six dollars."
+  },
+  {
+   "tag": "HOW CLOSE?",
+   "text": "Typical miss ≈ 11%",
+   "sub": "About 79% within 20%",
+   "size": 80,
+   "say": "The median miss is about eleven percent of the rent, and about seventy-nine percent of predictions land within twenty percent."
+  },
+  {
+   "tag": "ERROR ANALYSIS",
+   "text": "Big houses, big misses",
+   "sub": "Studios: biggest % error",
+   "size": 80,
+   "say": "Where does it miss? The biggest dollar errors are on large detached houses, and studios have the biggest percentage errors. That shows where to improve, or trust the model less."
+  },
+  {
+   "tag": "WRITE IT UP",
+   "text": "Question, data, result",
+   "sub": "Plus limits and next steps",
+   "size": 80,
+   "say": "Finally, write it up for your portfolio: the question, the data and cleaning, the baseline and model error, where it struggles, and a clear note that the data is synthetic."
+  },
+  {
+   "tag": "NEXT LESSON",
+   "text": "A new module begins",
+   "sub": "Stay tuned",
+   "size": 80,
+   "say": "That completes our three portfolio projects. Next lesson, we start a new module of Data Science from Scratch."
+  },
+  {
+   "tag": "THANKS FOR WATCHING",
+   "text": "Follow, like & share for more",
+   "size": 92,
+   "sub": "Ayodele Odugbile · OpenFraudLab",
+   "say": "Follow, like, and share for more. This lesson was brought to you by Ayodele Odugbile, of OpenFraudLab."
+  }
+ ],
+ "summary": "Split listings by time, compare a simple baseline (median rent by property type, about $605 average miss) with a linear regression on log rent (about $266 average miss, median miss about 11%). Then check where the model misses most and write up the question, data, results and limits for your portfolio.",
+ "practice": "A model predicts rents of $1,000, $2,000 and $3,000 for homes that actually rent for $1,100, $1,800 and $3,300. Work out each absolute error and the mean absolute error (MAE)."
+}

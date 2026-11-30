@@ -131,11 +131,11 @@ No prior coding or statistics knowledge is needed. Code arrives gradually, from 
 | 34 | Project 2 · Part 1: Clinic no-shows — framing the problem and preparing the data | [▶ Watch](https://www.tiktok.com/@_drhola) | [📝 Notes](notes/lesson-34.md) |
 | 35 | Project 2 · Part 2: Clinic no-shows — who misses appointments, and why? | [▶ Watch](https://www.tiktok.com/@_drhola) | [📝 Notes](notes/lesson-35.md) |
 | 36 | Project 2 · Part 3: Clinic no-shows — predicting no-shows and targeting reminders | [▶ Watch](https://www.tiktok.com/@_drhola) | [📝 Notes](notes/lesson-36.md) |
-| 37 | Project 3 · Part 1: City rents — cleaning listings and building features | 🔜 Soon | — |
-| 38 | Project 3 · Part 2: City rents — exploring prices across the city | 🔜 Soon | — |
-| 39 | Project 3 · Part 3: City rents — a price model, error analysis and portfolio write-up | 🔜 Soon | — |
+| 37 | Project 3 · Part 1: City rents — cleaning listings and building features | [▶ Watch](https://www.tiktok.com/@_drhola) | [📝 Notes](notes/lesson-37.md) |
+| 38 | Project 3 · Part 2: City rents — exploring prices across the city | [▶ Watch](https://www.tiktok.com/@_drhola) | [📝 Notes](notes/lesson-38.md) |
+| 39 | Project 3 · Part 3: City rents — a price model, error analysis and portfolio write-up | [▶ Watch](https://www.tiktok.com/@_drhola) | [📝 Notes](notes/lesson-39.md) |
 
-<sub>36 of 39 planned lessons released · new lessons are added daily.</sub>
+<sub>39 of 39 planned lessons released · new lessons are added daily.</sub>
 <!-- COURSE-TABLE:END -->
 
 ## 🗺️ Roadmap
