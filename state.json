@@ -307,9 +307,16 @@
       "lesson": 39,
       "status": "rendered and pushed 2026-11-30; NOT scheduled (Metricool November account limit reached)",
       "video": "videos/ds39_p3_rent_model.mp4"
+    },
+    {
+      "lesson": 32,
+      "status": "rescheduled via Metricool (backlog, December quota)",
+      "video": "videos/ds32_p1_credit_eda.mp4",
+      "publish": "2026-12-01T13:00 Africa/Lagos",
+      "metricool_id": 448855760
     }
   ],
   "academy_next": 40,
   "posted_through": 31,
-  "posting_note": "Metricool Free plan (20 posts/month). November limit reached: lessons 32 and 33 (scheduled 2026-11-28) failed with 'You have reached your Metricool account limit.' Lesson 31 published. Nov 29 and Nov 30 runs rendered lessons 34-39 but did not schedule them. Backlog to post from December: 32-39 (videos already in videos/). curriculum.json ends at lesson 39."
+  "posting_note": "Metricool Free plan (20 posts/month). Following PIPELINE.md cadence: one lesson per run on Mon/Tue/Thu/Fri at 13:00 Lagos, backlog first. 2026-12-01: lesson 32 scheduled (Metricool 448855760). Remaining backlog: 33-39 (videos already in videos/). curriculum.json ends at lesson 39; no new lessons until the backlog is posted."
 }
