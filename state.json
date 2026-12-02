@@ -310,13 +310,14 @@
     },
     {
       "lesson": 32,
-      "status": "rescheduled via Metricool (backlog, December quota)",
+      "status": "PUBLISHED on TikTok (backlog, December quota)",
       "video": "videos/ds32_p1_credit_eda.mp4",
       "publish": "2026-12-01T13:00 Africa/Lagos",
-      "metricool_id": 448855760
+      "metricool_id": 448855760,
+      "tiktok_url": "https://www.tiktok.com/@_drhola/video/7714304841857649940"
     }
   ],
   "academy_next": 40,
-  "posted_through": 31,
-  "posting_note": "Metricool Free plan (20 posts/month). Following PIPELINE.md cadence: one lesson per run on Mon/Tue/Thu/Fri at 13:00 Lagos, backlog first. 2026-12-01: lesson 32 scheduled (Metricool 448855760). Remaining backlog: 33-39 (videos already in videos/). curriculum.json ends at lesson 39; no new lessons until the backlog is posted."
+  "posted_through": 32,
+  "posting_note": "Metricool Free plan (20 posts/month). Following PIPELINE.md cadence: one lesson per run on Mon/Tue/Thu/Fri at 13:00 Lagos, backlog first. 2026-12-01: lesson 32 published. 2026-12-02 (Wednesday): no post. Remaining backlog: 33-39 (videos already in videos/). curriculum.json ends at lesson 39; no new lessons until the backlog is posted."
 }
