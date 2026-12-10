@@ -295,8 +295,10 @@
     },
     {
       "lesson": 37,
-      "status": "rendered and pushed 2026-11-30; NOT scheduled (Metricool November account limit reached)",
-      "video": "videos/ds37_p3_rent_framing.mp4"
+      "status": "scheduled via Metricool (backlog, December quota)",
+      "video": "videos/ds37_p3_rent_framing.mp4",
+      "publish": "2026-12-10T13:00 Africa/Lagos",
+      "metricool_id": 461879225
     },
     {
       "lesson": 38,
@@ -351,5 +353,5 @@
   ],
   "academy_next": 40,
   "posted_through": 36,
-  "posting_note": "Metricool Free plan (20 posts/month). Following PIPELINE.md cadence: one lesson per run on Mon/Tue/Thu/Fri at 13:00 Lagos, backlog first. 2026-12-01: lesson 32 published. 2026-12-02 (Wednesday): no post. 2026-12-03 (Thursday): lesson 33 scheduled 13:00 (Metricool 452013567). 2026-12-03: lesson 33 published. 2026-12-04 (Friday): lesson 34 scheduled 13:00 (Metricool 453595999). 2026-12-04: lesson 34 published. 2026-12-05 (Saturday): no post. 2026-12-06 (Sunday): no post. 2026-12-07 (Monday): lesson 35 scheduled 13:00 (Metricool 457203121). 2026-12-07: lesson 35 published. 2026-12-08 (Tuesday): lesson 36 scheduled 13:00 (Metricool 458840809). 2026-12-08: lesson 36 published. 2026-12-09 (Wednesday): no post. Remaining backlog: 37-39 (videos already in videos/). curriculum.json ends at lesson 39; no new lessons until the backlog is posted."
+  "posting_note": "Metricool Free plan (20 posts/month). Following PIPELINE.md cadence: one lesson per run on Mon/Tue/Thu/Fri at 13:00 Lagos, backlog first. 2026-12-01: lesson 32 published. 2026-12-02 (Wednesday): no post. 2026-12-03 (Thursday): lesson 33 scheduled 13:00 (Metricool 452013567). 2026-12-03: lesson 33 published. 2026-12-04 (Friday): lesson 34 scheduled 13:00 (Metricool 453595999). 2026-12-04: lesson 34 published. 2026-12-05 (Saturday): no post. 2026-12-06 (Sunday): no post. 2026-12-07 (Monday): lesson 35 scheduled 13:00 (Metricool 457203121). 2026-12-07: lesson 35 published. 2026-12-08 (Tuesday): lesson 36 scheduled 13:00 (Metricool 458840809). 2026-12-08: lesson 36 published. 2026-12-09 (Wednesday): no post. 2026-12-10 (Thursday): lesson 37 scheduled 13:00 (Metricool 461879225). Remaining backlog: 38-39 (videos already in videos/). curriculum.json ends at lesson 39; no new lessons until the backlog is posted."
 }
