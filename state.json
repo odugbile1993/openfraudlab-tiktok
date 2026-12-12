@@ -302,8 +302,9 @@
     },
     {
       "lesson": 38,
-      "status": "rendered and pushed 2026-11-30; NOT scheduled (Metricool November account limit reached)",
-      "video": "videos/ds38_p3_rent_eda.mp4"
+      "status": "PUBLISHED on TikTok (backlog, December quota)",
+      "video": "videos/ds38_p3_rent_eda.mp4",
+      "tiktok_url": "https://www.tiktok.com/@_drhola/video/7718016371740822804"
     },
     {
       "lesson": 39,
@@ -360,13 +361,14 @@
     },
     {
       "lesson": 38,
-      "status": "scheduled via Metricool (backlog, December quota)",
+      "status": "PUBLISHED on TikTok (backlog, December quota)",
       "video": "videos/ds38_p3_rent_eda.mp4",
       "publish": "2026-12-11T13:00 Africa/Lagos",
-      "metricool_id": 463426459
+      "metricool_id": 463426459,
+      "tiktok_url": "https://www.tiktok.com/@_drhola/video/7718016371740822804"
     }
   ],
   "academy_next": 40,
-  "posted_through": 37,
-  "posting_note": "Metricool Free plan (20 posts/month). Following PIPELINE.md cadence: one lesson per run on Mon/Tue/Thu/Fri at 13:00 Lagos, backlog first. 2026-12-01: lesson 32 published. 2026-12-02 (Wednesday): no post. 2026-12-03 (Thursday): lesson 33 scheduled 13:00 (Metricool 452013567). 2026-12-03: lesson 33 published. 2026-12-04 (Friday): lesson 34 scheduled 13:00 (Metricool 453595999). 2026-12-04: lesson 34 published. 2026-12-05 (Saturday): no post. 2026-12-06 (Sunday): no post. 2026-12-07 (Monday): lesson 35 scheduled 13:00 (Metricool 457203121). 2026-12-07: lesson 35 published. 2026-12-08 (Tuesday): lesson 36 scheduled 13:00 (Metricool 458840809). 2026-12-08: lesson 36 published. 2026-12-09 (Wednesday): no post. 2026-12-10 (Thursday): lesson 37 scheduled 13:00 (Metricool 461879225). curriculum.json ends at lesson 39; no new lessons until the backlog is posted. 2026-12-10: lesson 37 published. 2026-12-11 (Friday): lesson 38 scheduled 13:00 (Metricool 463426459). Remaining backlog: 39 (video already in videos/)."
+  "posted_through": 38,
+  "posting_note": "Metricool Free plan (20 posts/month). Following PIPELINE.md cadence: one lesson per run on Mon/Tue/Thu/Fri at 13:00 Lagos, backlog first. 2026-12-01: lesson 32 published. 2026-12-02 (Wednesday): no post. 2026-12-03 (Thursday): lesson 33 scheduled 13:00 (Metricool 452013567). 2026-12-03: lesson 33 published. 2026-12-04 (Friday): lesson 34 scheduled 13:00 (Metricool 453595999). 2026-12-04: lesson 34 published. 2026-12-05 (Saturday): no post. 2026-12-06 (Sunday): no post. 2026-12-07 (Monday): lesson 35 scheduled 13:00 (Metricool 457203121). 2026-12-07: lesson 35 published. 2026-12-08 (Tuesday): lesson 36 scheduled 13:00 (Metricool 458840809). 2026-12-08: lesson 36 published. 2026-12-09 (Wednesday): no post. 2026-12-10 (Thursday): lesson 37 scheduled 13:00 (Metricool 461879225). curriculum.json ends at lesson 39; no new lessons until the backlog is posted. 2026-12-10: lesson 37 published. 2026-12-11 (Friday): lesson 38 scheduled 13:00 (Metricool 463426459). 2026-12-11: lesson 38 published. 2026-12-12 (Saturday): no post. Remaining backlog: 39 (video already in videos/)."
 }
